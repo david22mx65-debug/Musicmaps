@@ -1,0 +1,41 @@
+{
+  "background_color": "#000000",
+  "dir": "auto",
+  "display": "fullscreen",
+  "name": "ais-dev-37d5mey3yfzgdkamfkeqfs-301884282957.us-west2.run",
+  "orientation": "any",
+  "scope": "https://ais-pre-37d5mey3yfzgdkamfkeqfs-301884282957.us-west2.run.app/",
+  "short_name": "ais-dev-37d5mey3yfzgdkamfkeqfs-301884282957.us-west2.run",
+  "start_url": "https://ais-dev-37d5mey3yfzgdkamfkeqfs-301884282957.us-west2.run.app",
+  "theme_color": "#1cb800",
+  "icons": [
+    {
+      "src": "https://ais-dev-37d5mey3yfzgdkamfkeqfs-301884282957.us-west2.run.app/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "MusicMaps ",
+  "description": "Music_Maps_es_una_aplicación_que_usa_tu_ubicación_para_poner_músicas_a_lugares_de_tu_ciudad_o_del_mundo_para_cuando_entres_ahí_ya_esté_tocando_tu_música_favorita",
+  "lang": "en",
+  "display_override": [
+    "window-controls-overlay"
+  ],
+  "related_applications": [
+    {
+      "platform": "chrome_web_store",
+      "url": "https://share.google/h4CCVmBWdhvqbnuxk",
+      "id": "Google Maps"
+    }
+  ],
+  "categories": [
+    "navigation"
+  ]
+}
